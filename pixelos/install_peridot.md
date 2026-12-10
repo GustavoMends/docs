@@ -1,5 +1,7 @@
 # Before you start
 
+- Have **platform-tools** (`adb` and `fastboot`) set up on your PC, on the latest version or at least the minimum required.
+- **Back up your data.** A clean install formats your internal storage.
 - Download the ROM zip and the **`addons`** folder from the download link. The `addons` folder is in the same location as the ROM zip.
 
 > [!NOTE]
