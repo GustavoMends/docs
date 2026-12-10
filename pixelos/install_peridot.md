@@ -41,7 +41,10 @@ adb sideload path/to/ROM.zip
 > The progress may stop at around **45–47%** and appear stuck. This is normal. It's a display quirk, and it means the transfer is complete.
 
 > [!NOTE]
-> The device firmware is already bundled with the ROM, so you **don't** need to flash a separate firmware package.
+> The device firmware is already bundled with the ROM (HyperOS `OS3.0.6.0.WNPMIXM`), so you **don't** need to flash a separate firmware package.
+
+> [!NOTE]
+> PixelOS already includes **GApps**, so you **don't** need to flash a separate GApps package.
 
 ### Step 4: Format data and reboot
 
